@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Dasheva Ivan Tyastama · Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FFF6E3; --ink:#111827;
+    --r:20px; --h1:clamp(56px,16vw,200px); --h2:clamp(26px,3.2vw,38px); --lead:clamp(16px,2.2vw,22px)
+  }
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial;background:#fff;color:var(--ink)}
+  .h1{font-family:Poppins,Inter; font-weight:900; font-size:var(--h1); letter-spacing:-.02em}
+  .h2{font-family:Poppins,Inter; font-weight:800; font-size:var(--h2); letter-spacing:-.01em}
+  .lead{font-size:var(--lead); color:#374151}
+  .card{background:#fff;border:1px solid #E5E7EB;border-radius:var(--r);box-shadow:0 1px 0 rgba(0,0,0,.04)}
+  .pill{font-size:12.5px;background:#F3F4F6;border:1px solid #E5E7EB;border-radius:9999px;padding:.35rem .6rem;white-space:nowrap}
+  .logo{width:48px;height:48px;border-radius:10px;border:1px solid #E5E7EB;object-fit:cover;background:#fff}
+  /* dot nav */
+  .navdot{width:10px;height:10px;border-radius:9999px;background:#D1D5DB;display:block;transition:transform .15s}
+  .navdot.active{background:#111827; transform:scale(1.2)}
+  /* reveal */
+  .reveal{opacity:0; transform:translateY(12px); transition:opacity .4s, transform .4s}
+  .reveal.show{opacity:1; transform:none}
+
+  .navdot{width:10px;height:10px;border-radius:9999px;background:#d1d5db;display:block;transition:transform .2s ease}
+.navdot.active{background:#111827;transform:scale(1.2)}
+
+.dot-label{
+  position:fixed; right:52px; top:50%;
+  transform:translateY(-50%) scale(.98);
+  padding:6px 10px; border-radius:9999px;
+  background:rgba(17,24,39,.92); color:#fff; font:600 12px/1 Inter,system-ui;
+  opacity:0; pointer-events:none; transition:opacity .18s ease, transform .18s ease;
+  filter:drop-shadow(0 6px 18px rgba(0,0,0,.18));
+  z-index:60;
+}
+.dot-label.show{opacity:1; transform:translateY(-50%) scale(1)}
+
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header class="sticky top-0 z-50 backdrop-blur bg-white/80 border-b border-black/5">
+  <div class="max-w-6xl mx-auto px-4 py-2.5 flex items-center justify-between">
+    <div class="font-extrabold">Portfolio</div>
+    <nav class="hidden md:flex gap-5 text-sm">
+      <a href="#p1" class="hover:underline">Cover</a>
+      <a href="#about" class="hover:underline">About</a>
+      <a href="#experience" class="hover:underline">Experience</a>
+      <a href="#projects" class="hover:underline">Projects</a>
+      <a href="#certificates" class="hover:underline">Certificates</a>
+      <a href="#contact" class="hover:underline">Contact</a>
+    </nav>
+    <a href="#contact" class="rounded-xl border px-3 py-1.5 text-sm font-semibold shadow-sm hover:shadow">Hire me</a>
+    <a href="https://drive.google.com/file/d/1NKS7vOJIzMjqC_89MnljnBK5BYoAmbYD/view?usp=sharing"
+   target="_blank" rel="noopener"
+   class="rounded-xl border px-3 py-1.5 text-sm font-semibold shadow-sm hover:shadow">
+  View Full Portfolio (PDF)
+</a>
+
+  </div>
+</header>
+
+<main class="relative">
+<!-- DOT NAV -->
+<div id="dotnav" class="hidden md:flex fixed right-4 top-1/2 -translate-y-1/2 flex-col gap-2 z-40">
+  <a href="#p1"          class="navdot" data-label="Cover"         aria-label="Cover"></a>
+  <a href="#about"       class="navdot" data-label="About"         aria-label="About"></a>
+  <a href="#experience"  class="navdot" data-label="Experience"    aria-label="Experience"></a>
+  <a href="#projects"    class="navdot" data-label="Projects"      aria-label="Projects"></a>
+  <a href="#certificates"class="navdot" data-label="Certificates"  aria-label="Certificates"></a>
+  <a href="#contact"     class="navdot" data-label="Contact"       aria-label="Contact"></a>
+</div>
+
+<!-- Label yang muncul di samping dot -->
+<div id="dotLabel" class="dot-label">Label</div>
+
+
+  <!-- PAGE 1 · COVER -->
+  <section id="p1" class="relative min-h-[92vh] flex items-center">
+    <div class="absolute -left-[12vw] top-[10vh] w-[clamp(280px,42vw,680px)] aspect-[1/1] rounded-full" style="background:var(--bg)"></div>
+    <div class="relative w-full max-w-[1200px] mx-auto px-6 text-center">
+      <h1 class="h1">PORTFOLIO</h1>
+      <p class="mt-8 lead">By Dasheva Ivan Tyastama</p>
+    </div>
+  </section>
+
+  <!-- PAGE 2 · ABOUT -->
+  <section id="about" class="min-h-[92vh] flex items-center" style="background:var(--bg)">
+    <div class="w-full max-w-[1200px] mx-auto px-6 grid md:grid-cols-[1.15fr_.85fr] gap-10 items-center">
+      <div class="reveal">
+        <h2 class="h2">Fresh Graduate – Information Systems</h2>
+        <div class="mt-1 font-semibold">Dasheva Ivan Tyastama</div>
+        <p class="mt-5">
+          A fresh graduate majoring in Information Systems from Telkom University with strong adaptability,
+          critical thinking, and analytical skills. Experienced in collaborating within teams and passionate about
+          the tech industry, particularly in web development and project management. Always eager to learn and
+          contribute to impactful digital solutions.
+        </p>
+        <p class="mt-4">
+          I’m someone who finds joy in building things—whether it's a line of code or a collaborative idea.
+          My journey has shaped me to be a flexible and critical thinker, and now I’m excited to take the next
+          step into the tech industry.
+        </p>
+      </div>
+      <figure class="reveal relative rounded-2xl overflow-hidden bg-white border shadow">
+        <!-- GANTI dengan file fotomu -->
+        <img src="assets/img_1.jpeg" alt="Portrait" class="w-full h-auto block">
+        <figcaption class="absolute bottom-6 left-6 right-6 md:left-10 md:right-10 px-5 py-3 md:py-4 rounded-xl md:rounded-2xl bg-[#E9DFC9]/90 backdrop-blur border border-black/10">
+          <div class="font-extrabold leading-none" style="font-size:clamp(18px,2.8vw,36px)">Dasheva Ivan Tyastama</div>
+          <div class="text-slate-800/90" style="font-size:clamp(12px,1.6vw,18px)">Fresh Graduate – Information Systems</div>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- PAGE 3 · EXPERIENCE -->
+  <section id="experience" class="min-h-[92vh] flex items-center">
+    <div class="w-full max-w-[1120px] mx-auto px-6">
+      <h2 class="h2 mb-6">Experience</h2>
+
+      <div class="grid md:grid-cols-2 gap-7">
+        <!-- Telkom -->
+        <article class="card p-5">
+          <div class="flex items-start gap-4">
+            <img src="assets/telkom.png" class="logo" alt="">
+            <div class="flex-1">
+              <div class="flex items-start justify-between gap-3">
+                <h3 class="font-bold text-[clamp(16px,1.8vw,20px)] leading-tight">Learning Module Developer Intern</h3>
+                <span class="pill">Feb – Jul 2025</span>
+              </div>
+              <div class="text-sm text-slate-600 mt-1">PT Telkom Indonesia (Persero) Tbk</div>
+              <ul class="list-disc ml-5 mt-2 space-y-1 text-sm text-slate-800">
+                <li>Designed learning journeys & objective structures for KID 2025 & subsidiaries.</li>
+                <li>Curated & redesigned materials (articles, videos, podcasts).</li>
+                <li>AI research & chatbot prototype (Dify) for content delivery.</li>
+                <li>Mapped interactive simulations to Telkom’s competency framework.</li>
+                <li>Produced reports, breakdowns, & feedback analysis.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- Kedaireka -->
+        <article class="card p-5">
+          <div class="flex items-start gap-4">
+            <img src="assets/kedaireka.jpg" class="logo" alt="">
+            <div class="flex-1">
+              <div class="flex items-start justify-between gap-3">
+                <h3 class="font-bold text-[clamp(16px,1.8vw,20px)] leading-tight">Research Assistant</h3>
+                <span class="pill">Aug 2024 – Jan 2025</span>
+              </div>
+              <div class="text-sm text-slate-600 mt-1">MBKM Riset Kedaireka</div>
+              <ul class="list-disc ml-5 mt-2 space-y-1 text-sm text-slate-800">
+                <li>Developed a GPS- and IoT-based railway navigation system to enhance train operator awareness and safety.</li>
+                <li>Designed UI/UX in Figma and built front-end using HTML, Bootstrap, and Yii Framework (PHP).</li>
+                <li>Created 3D train station models with Blender and integrated them into the system.</li>
+                <li>Handled software-hardware integration, testing, and performance analysis.</li>
+                <li>Contributed to HAKI documentation for industrial design and application.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- Tirta Benteng (full width) -->
+        <article class="card p-5 md:col-span-2">
+          <div class="flex items-start gap-4">
+            <img src="assets/img_15.jpeg" class="logo" alt="">
+            <div class="flex-1">
+              <div class="flex items-start justify-between gap-3">
+                <h3 class="font-bold text-[clamp(16px,1.8vw,20px)] leading-tight">Information Technology Staff Intern</h3>
+                <span class="pill">Jul – Aug 2024</span>
+              </div>
+              <div class="text-sm text-slate-600 mt-1">Perumda Tirta Benteng</div>
+              <ul class="list-disc ml-5 mt-2 space-y-1 text-sm text-slate-800">
+        <li>Developed a Whistleblowing System website from scratch to support internal/external misconduct reporting.</li>
+        <li>Handled full-stack development using Laravel, MySQL, and Bootstrap, including system design, prototyping (Figma), and implementation.</li>
+        <li>Delivered end-to-end system flow: requirement analysis → UI/UX design → backend integration → deployment.</li>
+        <li>Conducted final testing and provided documentation for system handover.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE 4+ · PROJECTS -->
+  <section id="projects" class="py-14" style="background:var(--bg)">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="h2">Projects</h2>
+      <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Passenger Information Display System -->
+        <article class="card p-5 reveal">
+          <img src="assets/img_19.png" class="w-full h-40 object-cover rounded-xl mb-3" alt="">
+          <h3 class="font-bold">Passenger Information Display System (Final Project)</h3>
+          <p class="text-sm text-slate-700 mt-2">
+            Real-time web display for train stations (schedules, locations, alerts) using GPS & simulated IoT.
+          </p>
+          <p class="text-xs text-slate-500 mt-2"><strong>Stack:</strong> Yii · MySQL · Leaflet.js</p>
+        </article>
+
+        <!-- NavTrain -->
+        <article class="card p-5 reveal">
+          <img src="assets/img_25.png" class="w-full h-40 object-cover rounded-xl mb-3" alt="">
+          <h3 class="font-bold">NavTrain — Railway Navigation</h3>
+          <p class="text-sm text-slate-700 mt-2">
+            Research assistant on monitoring & safety; literature, data, UI prototype, documentation.
+          </p>
+          <p class="text-xs text-slate-500 mt-2"><strong>Tools:</strong> Figma · Yii · MySQL · IoT · GitHub</p>
+        </article>
+
+        <!-- WBS -->
+        <article class="card p-5 reveal">
+          <img src="assets/img_27.png" class="w-full h-40 object-cover rounded-xl mb-3" alt="">
+          <h3 class="font-bold">Whistleblowing System Website</h3>
+          <p class="text-sm text-slate-700 mt-2">
+            Anonymous & secure reporting platform built during internship; end-to-end flow & deployment.
+          </p>
+          <p class="text-xs text-slate-500 mt-2"><strong>Tech:</strong> Laravel · MySQL · Bootstrap</p>
+          <a class="mt-2 inline-block text-sm font-semibold underline" href="https://github.com/dashevaivan/WBS-Project" target="_blank">GitHub Repository</a>
+        </article>
+
+        <!-- StudyBuddy -->
+        <article class="card p-5 reveal">
+          <img src="assets/img_31.png" class="w-full h-40 object-cover rounded-xl mb-3" alt="">
+          <h3 class="font-bold">Learning Management System (StudyBuddy)</h3>
+          <p class="text-sm text-slate-700 mt-2">
+            LMS for course management, progress tracking, quizzes; frontend + UI/UX & multimedia integration.
+          </p>
+          <p class="text-xs text-slate-500 mt-2"><strong>Stack:</strong> Laravel · HTML/CSS · JS · Bootstrap</p>
+          <a class="mt-2 inline-block text-sm font-semibold underline" href="https://github.com/Mahatma22/StudyBuddy" target="_blank">GitHub Repository</a>
+        </article>
+
+        <!-- Microservice -->
+        <article class="card p-5 reveal">
+          <img src="assets/img_34.png" class="w-full h-40 object-cover rounded-xl mb-3" alt="">
+          <h3 class="font-bold">Simple Microservice App (REST + Event-Based)</h3>
+          <p class="text-sm text-slate-700 mt-2">
+            Food-ordering simulation; REST APIs & RabbitMQ for inter-service messaging.
+          </p>
+          <p class="text-xs text-slate-500 mt-2"><strong>Stack:</strong> Node.js · Express · RabbitMQ · Docker</p>
+          <a class="mt-2 inline-block text-sm font-semibold underline" href="https://github.com/dashevaivan/TUBES-IAE" target="_blank">GitHub Repository</a>
+        </article>
+
+        <!-- SEKA -->
+        <article class="card p-5 reveal">
+          <img src="assets/img_37.png" class="w-full h-40 object-cover rounded-xl mb-3" alt="">
+          <h3 class="font-bold">SEKA Web Development (Vehicle Rental)</h3>
+          <p class="text-sm text-slate-700 mt-2">
+            Final assignment; auth, bookings, responsive UI, smooth data flow.
+          </p>
+          <p class="text-xs text-slate-500 mt-2"><strong>Stack:</strong> Laravel · MySQL · HTML/CSS · JS</p>
+          <a class="mt-2 inline-block text-sm font-semibold underline" href="https://github.com/Hartaeyou/TubesWAD" target="_blank">GitHub Repository</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATES -->
+  <section id="certificates" class="py-14">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="h2">Certificates</h2>
+      <div class="mt-6 grid md:grid-cols-2 gap-6">
+        <article class="card p-4 reveal">
+          <img src="assets/img_38.png" class="w-full object-contain rounded-xl" alt="">
+          <div class="mt-3">
+            <div class="font-semibold">Certificate of Competence – Web Developer</div>
+            <div class="text-sm text-slate-600">BNSP — December 2024</div>
+          </div>
+        </article>
+        <article class="card p-4 reveal">
+          <img src="assets/img_39.png" class="w-full object-contain rounded-xl" alt="">
+          <div class="mt-3">
+            <div class="font-semibold">Certificate of Completion — LMD Intern</div>
+            <div class="text-sm text-slate-600">PT Telkom Indonesia — 2025</div>
+          </div>
+        </article>
+      </div>
+
+      <div class="mt-8 grid md:grid-cols-3 gap-6">
+        <article class="card p-4 reveal">
+          <img src="assets/img_40.png" class="w-full object-contain rounded-xl" alt="">
+          <div class="mt-3">
+            <div class="font-semibold">Soft Skill Career Class — STAR</div>
+            <div class="text-sm text-slate-600">Career & Alumni Development · Telkom University</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-14" style="background:var(--bg)">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="h2">Work With Me</h2>
+      <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <a href="tel:+6285156592595" class="card p-4 hover:shadow-md">
+          <div class="text-sm font-semibold">Number</div>
+          <div class="text-slate-700">(+62) 851 5659 2595</div>
+        </a>
+        <a href="mailto:iivan1415@gmail.com" class="card p-4 hover:shadow-md">
+          <div class="text-sm font-semibold">Email</div>
+          <div class="text-slate-700">iivan1415@gmail.com</div>
+        </a>
+        <a href="https://www.linkedin.com/in/dashevaivan/" target="_blank" class="card p-4 hover:shadow-md">
+          <div class="text-sm font-semibold">LinkedIn</div>
+          <div class="text-slate-700">linkedin.com/in/dashevaivan/</div>
+        </a>
+      </div>
+      <div class="mt-10 text-xs text-slate-400">© Dasheva Ivan Tyastama — Portfolio</div>
+    </div>
+  </section>
+</main>
+
+<!-- JS: dot highlight + reveal -->
+<script>
+  // --- DOT NAV + LABEL ---
+  // Ambil semua dot berdasarkan anchor di #dotnav
+  const dotEls = [...document.querySelectorAll('#dotnav .navdot')];
+  // Map: id section -> element dot
+  const dots = Object.fromEntries(
+    dotEls.map(a => [a.getAttribute('href').slice(1), a])
+  );
+
+  const ids = Object.keys(dots);
+  const dotLabel = document.getElementById('dotLabel');
+  let hideTimer;
+
+  function showDotLabel(dot) {
+    if (!dot) return;
+    const r = dot.getBoundingClientRect();
+    dotLabel.style.top = (r.top + r.height / 2) + 'px';
+    dotLabel.textContent = dot.dataset.label || '';
+    dotLabel.classList.add('show');
+    clearTimeout(hideTimer);
+    hideTimer = setTimeout(() => dotLabel.classList.remove('show'), 1200);
+  }
+
+  // Hover/focus juga munculin label
+  dotEls.forEach(d => {
+    d.addEventListener('mouseenter', () => showDotLabel(d));
+    d.addEventListener('focus', () => showDotLabel(d));
+    d.addEventListener('mouseleave', () => dotLabel.classList.remove('show'));
+    d.addEventListener('blur', () => dotLabel.classList.remove('show'));
+  });
+
+  // Observer untuk nyalain dot aktif + munculin label saat ganti section
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        Object.values(dots).forEach(d => d.classList.remove('active'));
+        const currentDot = dots[e.target.id];
+        if (currentDot) {
+          currentDot.classList.add('active');
+          showDotLabel(currentDot);
+        }
+      }
+    });
+  }, { rootMargin: '-45% 0px -45% 0px', threshold: 0.2 });
+
+  ids.forEach(id => {
+    const sec = document.getElementById(id);
+    if (sec) obs.observe(sec);
+  });
+
+  // --- REVEAL (biarkan yang lama kalau sudah ada) ---
+  const reveals = [...document.querySelectorAll('.reveal')];
+  const io = new IntersectionObserver((ents)=>{
+    ents.forEach(e=>{
+      if(e.isIntersecting){ e.target.classList.add('show'); io.unobserve(e.target); }
+    });
+  }, {rootMargin:'-10% 0px -10% 0px', threshold:0.2});
+  reveals.forEach(el=>io.observe(el));
+</script>
+
+</body>
+</html>
